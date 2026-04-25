@@ -1,0 +1,322 @@
+[
+  {
+    "question": "What is Konayam?",
+    "answer": "Konayam is a technology company that provides advanced AI chatbot solutions to help businesses automate communication, enhance customer engagement, and improve operational efficiency."
+  },
+  {
+    "question": "Who founded Konayam?",
+    "answer": "Konayam was founded by Bichakshan, with the vision of making intelligent AI assistants accessible and reliable for every business."
+  },
+  {
+    "question": "Where are you located?",
+    "answer": "We’re based in Bengaluru, India, but we work with clients across the country and internationally."
+  },
+  {
+    "question": "What industries do you serve?",
+    "answer": "We work across multiple industries including education, healthcare, retail, real estate, IT services, and startups — essentially any business that wants to improve customer experience through AI chatbots."
+  },
+  {
+    "question": "How long have you been in business?",
+    "answer": "Konayam is a young and ambitious startup, but our team brings strong expertise and proven experience in AI development, automation, and enterprise-level chatbot deployment."
+  },
+  {
+    "question": "What makes Konayam different from other chatbot providers?",
+    "answer": "At Konayam, we focus on building trust through personalized AI experiences. Unlike generic bots, our chatbots are designed to understand your business tone, brand personality, and customer needs — giving every user an authentic and intelligent interaction."
+  },
+  {
+    "question": "Do you work with startups or only enterprises?",
+    "answer": "We work with both! Whether you’re a startup trying to scale fast or a large enterprise optimizing your support operations, we tailor our chatbot solutions to match your exact goals and budget."
+  },
+  {
+    "question": "Can I trust Konayam with my data security?",
+    "answer": "Yes, absolutely. We follow strict data handling protocols and industry best practices to ensure your business and customer data remain secure at all times."
+  },
+  {
+    "question": "What services do you offer?",
+    "answer": "We provide end-to-end AI chatbot development — from design, training, and integration to maintenance. Our services include website chatbots, WhatsApp automation, voice bots, and AI-powered workflow automation."
+  },
+  {
+    "question": "Can you build a chatbot for my business?",
+    "answer": "Yes, definitely. We build custom chatbots that fit your business goals — whether it’s for lead generation, customer support, or internal automation."
+  },
+  {
+    "question": "Do you make chatbots for websites only or also for apps?",
+    "answer": "Our chatbots work seamlessly across websites, mobile apps, and messaging platforms like WhatsApp, Telegram, and Facebook Messenger."
+  },
+  {
+    "question": "Can your chatbot integrate with WhatsApp, Slack, or Teams?",
+    "answer": "Yes, our chatbot supports multi-platform integration including WhatsApp Business API, Slack, Microsoft Teams, and more — ensuring smooth communication across all your channels."
+  },
+  {
+    "question": "Can your chatbot handle multiple languages?",
+    "answer": "Yes. We support multi-language chatbots that can interact in English, Hindi, Odia, and other regional or international languages, based on your audience."
+  },
+  {
+    "question": "Can I customize the chatbot’s tone and style?",
+    "answer": "Of course. We design chatbots that match your brand voice and personality — whether it’s friendly, formal, professional, or conversational."
+  },
+  {
+    "question": "Do you provide AI training for the chatbot?",
+    "answer": "Yes, we train each chatbot using your company data, FAQs, and tone so it understands your customers and delivers accurate responses."
+  },
+  {
+    "question": "Can your chatbot integrate with CRM/ERP systems?",
+    "answer": "Yes. We integrate with popular CRMs and ERPs like Salesforce, HubSpot, Zoho, and Tally, as well as custom APIs."
+  },
+  {
+    "question": "What kind of AI do you use?",
+    "answer": "We use advanced Natural Language Processing (NLP) models that enable the chatbot to understand intent, context, and emotions for more human-like conversations."
+  },
+  {
+    "question": "Can your chatbot be used for customer support?",
+    "answer": "Yes, our chatbot can handle customer queries 24/7, resolve tickets, and even escalate complex cases to your human team seamlessly."
+  },
+  {
+    "question": "Can I use your chatbot for lead generation?",
+    "answer": "Absolutely! Our chatbots are designed to capture leads, qualify them, and send them directly to your CRM in real time."
+  },
+  {
+    "question": "Do you make voice chatbots?",
+    "answer": "Yes, we also develop voice-enabled AI chatbots for IVR systems, call automation, and smart voice assistants."
+  },
+  {
+    "question": "Does your chatbot support e-commerce?",
+    "answer": "Yes, our chatbot can help customers browse products, track orders, and even complete purchases — all within the chat interface."
+  },
+  {
+    "question": "Can the chatbot book appointments?",
+    "answer": "Yes, it can manage appointment scheduling and calendar syncing, sending instant confirmations and reminders."
+  },
+  {
+    "question": "Can the chatbot handle payments?",
+    "answer": "Yes, we support secure payment gateway integration so users can complete transactions directly through chat."
+  },
+  {
+    "question": "Does your chatbot learn over time?",
+    "answer": "Yes, it uses machine learning to get smarter with every interaction, improving accuracy and response quality continuously."
+  },
+  {
+    "question": "How much does your chatbot cost?",
+    "answer": "Pricing depends on your project scope, integrations, and features. We offer flexible plans suitable for startups and enterprises alike."
+  },
+  {
+    "question": "Do you offer monthly or yearly plans?",
+    "answer": "Yes, we offer both monthly and yearly subscription options based on your preference and usage."
+  },
+  {
+    "question": "What’s included in the basic plan?",
+    "answer": "Our basic plan includes chatbot setup, essential integrations, initial training, and one month of performance monitoring."
+  },
+  {
+    "question": "Do you charge per user or per chatbot?",
+    "answer": "We generally charge per chatbot project, not per user. However, custom pricing can be arranged depending on business requirements."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, there are no hidden charges. Everything is clearly discussed and documented before we start the project."
+  },
+  {
+    "question": "Do you offer custom enterprise pricing?",
+    "answer": "Yes, for large-scale or complex requirements, we provide custom enterprise pricing tailored to your needs."
+  },
+  {
+    "question": "Can I cancel anytime?",
+    "answer": "Yes, you can cancel your subscription anytime — though we’re confident you’ll love staying with us!"
+  },
+  {
+    "question": "What technologies do you use to build chatbots?",
+    "answer": "We use a modern stack including React.js, Node.js, Python, and advanced NLP frameworks, ensuring scalability and performance."
+  },
+  {
+    "question": "Do you support cloud hosting (AWS, Azure, GCP)?",
+    "answer": "Yes, our chatbots can be hosted on AWS, Azure, Google Cloud, or any preferred environment."
+  },
+  {
+    "question": "Can I deploy on my own servers?",
+    "answer": "Yes, if you prefer, we can deploy the chatbot securely on your private or on-premise servers."
+  },
+  {
+    "question": "Can the chatbot be integrated with APIs?",
+    "answer": "Yes, we can integrate with REST APIs or third-party services to extend your chatbot’s functionality."
+  },
+  {
+    "question": "Can you integrate with legacy systems?",
+    "answer": "Yes, we specialize in connecting AI chatbots with legacy or existing systems using middleware or custom integration layers."
+  },
+  {
+    "question": "Can you integrate with my existing website?",
+    "answer": "Yes, our chatbots can be embedded on any website easily using a small code snippet or plugin."
+  },
+  {
+    "question": "Can the chatbot be trained on my company’s documents?",
+    "answer": "Yes, we can train your chatbot using PDFs, FAQs, and support articles so it answers based on your specific knowledge base."
+  },
+  {
+    "question": "Can I connect it with my knowledge base/FAQ?",
+    "answer": "Yes, absolutely. The chatbot can reference your FAQ pages, internal databases, or product documentation in real time."
+  },
+  {
+    "question": "Can I customize the chatbot UI?",
+    "answer": "Yes, you can fully customize the UI colors, layout, and welcome screen to match your brand identity."
+  },
+  {
+    "question": "Do you provide 24/7 support?",
+    "answer": "Yes, we provide 24/7 technical support and monitoring for enterprise clients."
+  },
+  {
+    "question": "Do you provide documentation?",
+    "answer": "Yes, every chatbot project comes with complete setup and maintenance documentation for your reference."
+  },
+  {
+    "question": "Do you provide admin training for my team?",
+    "answer": "Yes, we offer hands-on admin training so your team can manage and update the chatbot independently."
+  },
+  {
+    "question": "How long does it take to set up a chatbot?",
+    "answer": "On average, setup takes 7–15 days depending on project complexity and integrations required."
+  },
+  {
+    "question": "What data do you need from me?",
+    "answer": "We’ll need your business FAQs, workflow details, preferred tone, and API access (if any) to train and customize the chatbot effectively."
+  },
+  {
+    "question": "Do you provide onboarding support?",
+    "answer": "Yes, our team provides complete onboarding and deployment support, ensuring a smooth launch."
+  },
+  {
+    "question": "Can I migrate from my existing chatbot?",
+    "answer": "Yes, we help you migrate data, workflows, and user history from your old chatbot without downtime."
+  },
+  {
+    "question": "How do I deploy the chatbot on my site?",
+    "answer": "Once ready, we share a simple integration script or plugin that you can place in your website’s code — it’s quick and hassle-free."
+  },
+  {
+    "question": "Is there a mobile app available for managing the chatbot?",
+    "answer": "Currently, we don’t offer a separate mobile app for management. The chatbot integrates directly with your website or system, and we may introduce app support in the future."
+  },
+  {
+    "question": "Is the chatbot suitable for small businesses as well as large enterprises?",
+    "answer": "Yes, absolutely! Our chatbot is scalable and adaptable — suitable for both startups and large organizations."
+  },
+  {
+    "question": "Do you have case studies or success stories?",
+    "answer": "Yes, we do! Konayam has a collection of case studies and success stories showcasing the impact we've made for various businesses. You can explore them on our website for more details."
+  },
+  {
+    "question": "Do you have a free trial?",
+    "answer": "Yes, we do offer demos to give you a feel for our services. These demos are conducted through a call with our team, where we can walk you through everything and answer any questions you have."
+  },
+  {
+    "question": "Is there a limit on the number of conversations?",
+    "answer": "There is no fixed limit on the number of conversations. However, the cost does scale with usage, as it depends on API consumption. If you're comfortable with the associated costs, you can have unlimited conversations."
+  },
+  {
+    "question": "Do you offer discounts for startups or NGOs?",
+    "answer": "We don't specify discounts publicly, but we’re always open to discussing pricing and special considerations during a call with our team."
+  },
+  {
+    "question": "Do you offer monthly or yearly plans?",
+    "answer": "Yes, we offer both monthly and yearly plans. The exact structure depends on your specific requirements. Once you provide us with your details, our sales team will reach out to discuss the best pricing option for you."
+  },
+  {
+    "question": "What’s included in the basic plan?",
+    "answer": "The specifics of our basic plan are tailored to your requirements. Once we understand your needs, our sales team will provide a detailed breakdown of what’s included."
+  },
+  {
+    "question": "Do you charge per user or per chatbot?",
+    "answer": "We charge on a per-chatbot basis, not per user."
+  },
+  {
+    "question": "Are there hidden charges?",
+    "answer": "No, there are no hidden charges. All pricing is completely transparent, and what we agree upon is what you’ll pay."
+  },
+  {
+    "question": "Do you offer custom enterprise pricing?",
+    "answer": "Yes, we do. We offer custom pricing tailored to the specific needs of enterprise clients."
+  },
+  {
+    "question": "What technologies do you use to build chatbots?",
+    "answer": "We primarily use technologies like Vector DB, LangChain, and other foundational tools. We’re also flexible and open to accommodating any specific requirements you might have, which can be discussed in detail with our technical team during your consultation call."
+  },
+  {
+    "question": "Does your system follow the MVC architecture?",
+    "answer": "We're not strictly bound to the MVC architecture, but we’re always flexible and open to following any guidelines or best practices that you may require."
+  },
+  {
+    "question": "Do you use SQL or NoSQL for storage?",
+    "answer": "We utilize a variety of database solutions and can choose between SQL or NoSQL based on your specific requirements. We’re flexible and happy to accommodate your preferences."
+  },
+  {
+    "question": "How do you handle scalability?",
+    "answer": "Scalability largely depends on the infrastructure you have in place. Since we deploy the chatbot within your existing environment, it will scale according to your system’s capacity. If your infrastructure supports scalability, the chatbot will scale seamlessly as well."
+  },
+  {
+    "question": "Can your chatbot work offline?",
+    "answer": "No, the chatbot is designed to work online and requires an internet connection to function."
+  },
+  {
+    "question": "Do you support cloud hosting (AWS, Azure, GCP)?",
+    "answer": "Yes, we support all types of hosting, including AWS, Azure, and GCP."
+  },
+  {
+    "question": "Can I deploy on my own servers?",
+    "answer": "Yes, you can deploy the chatbot on your own servers."
+  },
+  {
+    "question": "Is the chatbot GDPR compliant?",
+    "answer": "We are fully open to adhering to all necessary compliance standards, including GDPR, to ensure data privacy and security."
+  },
+  {
+    "question": "How do you handle security and encryption?",
+    "answer": "We prioritize data security and are fully open to implementing robust encryption measures to protect your data."
+  },
+  {
+    "question": "Can the chatbot be integrated with APIs?",
+    "answer": "Yes, the chatbot can be seamlessly integrated with various APIs."
+  },
+  {
+    "question": "How do you handle peak traffic?",
+    "answer": "Handling peak traffic depends on the capacity of your infrastructure. If your infrastructure is equipped to manage high loads, our chatbot will seamlessly handle it as well."
+  },
+  {
+    "question": "Can you integrate with legacy systems?",
+    "answer": "Yes, we can integrate with legacy systems using custom middleware and APIs, ensuring smooth communication between old and new technologies."
+  },
+  {
+    "question": "Do you support single sign-on (SSO)?",
+    "answer": "Our chatbot doesn’t require a login or sign-up process, so SSO isn’t applicable in this context."
+  },
+  {
+    "question": "Can the chatbot be trained on my company’s documents?",
+    "answer": "Absolutely! We can train the chatbot using your company’s documents to ensure it provides accurate and relevant responses."
+  },
+  {
+    "question": "Can I connect it with my knowledge base or FAQ?",
+    "answer": "Yes, you can easily connect the chatbot with your existing knowledge base or FAQ."
+  },
+  {
+    "question": "Does your chatbot support analytics or insights on performance?",
+    "answer": "Yes, we can provide analytics features, and they can be customized based on your specific requirements."
+  },
+  {
+    "question": "Can the chatbot be customized in terms of its tone and style?",
+    "answer": "Yes, absolutely! The chatbot can be fully customized to match your preferred tone and style."
+  },
+  {
+    "question": "Do you provide documentation for setting up and maintaining the chatbot?",
+    "answer": "Yes, we provide comprehensive documentation along with maintenance support to ensure everything runs smoothly."
+  },
+  {
+    "question": "Do you offer training for my team to manage the chatbot?",
+    "answer": "Yes, we offer comprehensive training for your team to ensure they can manage the chatbot effectively."
+  },
+  {
+    "question": "Can the chatbot integrate with CRM systems like Salesforce or HubSpot?",
+    "answer": "Yes, the chatbot can be integrated with CRM systems like Salesforce, HubSpot, and others."
+  },
+  {
+    "question": "Can the chatbot be used for lead generation?",
+    "answer": "Yes, absolutely! The chatbot can be used for lead generation across various industries, including real estate."
+  }
+]
